@@ -2,8 +2,8 @@
 name: engineering-protocol
 description: >
   Apply a risk-based engineering workflow to software
-  development, debugging, refactoring, infrastructure,
-  Git operations, CI/CD, and production changes.
+  development, database work, debugging, refactoring,
+  infrastructure, Git operations, CI/CD, and production changes.
   Use when implementing, reviewing, validating, or
   planning technical changes.
 ---
@@ -38,7 +38,7 @@ Inspect → Change → Verify.
 Bug fixes, endpoints, isolated features.
 
 Workflow:
-Research → Implement → Test → Review.
+Research → Implement → Run relevant tests → Review.
 
 ### L2 — Complex
 
@@ -68,6 +68,7 @@ Read only the references relevant to the task.
 | Operation | Reference |
 |---|---|
 | Implementation or refactoring | [references/development.md](references/development.md) |
+| Any database work, including repository code, ORM, SQL, and migrations | Always read [references/database.md](references/database.md) first. |
 | Testing and validation | [references/verification.md](references/verification.md) |
 | Production operations | [references/production.md](references/production.md) |
 | Secrets and security | [references/security.md](references/security.md) |
@@ -82,6 +83,10 @@ Read applicable project-specific documentation.
 Do not invent missing project conventions.
 
 ## Execution Rules
+
+After defining the requirements and acceptance criteria for a feature, start
+with [test-driven development (TDD)](references/development.md#test-driven-development)
+at every task level. Write and run the first test before implementing the feature.
 
 Use subagents when independent research,
 context isolation, parallel execution, or

@@ -30,11 +30,13 @@ Type the appropriate invocation in your agent and follow it with the task.
 | Level | Typical task | Workflow |
 | --- | --- | --- |
 | L0 · Trivial | Typo, documentation, or mechanical edit | Inspect → Change → Verify |
-| L1 · Standard | Bug fix or isolated feature | Research → Implement → Test → Review |
+| L1 · Standard | Bug fix or isolated feature | Research → Implement → Run relevant tests → Review |
 | L2 · Complex | Refactor or cross-service change | Research → Plan → Review plan → Implement → Independent review → Verify |
 | L3 · Critical | Production, security-sensitive, or irreversible change | Research → Assess risk → Get approval → Back up → Plan → Execute → Verify → Recover if needed |
 
-[SKILL.md](SKILL.md) defines the core workflow and tells the agent which references to load for the task. The eight references cover [development](references/development.md), [verification](references/verification.md), [production](references/production.md), [security](references/security.md), [Git](references/git.md), [CI/CD](references/ci-cd.md), the [local environment](references/local-environment.md), and [documentation](references/documentation.md).
+Every feature starts with a failing test once its requirements and acceptance criteria are defined. See the [TDD workflow](references/development.md#test-driven-development).
+
+[SKILL.md](SKILL.md) defines the core workflow and tells the agent which references to load for the task. The references cover [development](references/development.md), [database work](references/database.md), [verification](references/verification.md), [production](references/production.md), [security](references/security.md), [Git](references/git.md), [CI/CD](references/ci-cd.md), the [local environment](references/local-environment.md), and [documentation](references/documentation.md).
 
 ## Русский
 
@@ -64,8 +66,10 @@ npx skills add luvlqq/engineering-protocol --skill engineering-protocol -g -a cl
 | Уровень | Типичная задача | Процесс |
 | --- | --- | --- |
 | L0 · Простая | Опечатка, документация или механическая правка | Изучить → Изменить → Проверить |
-| L1 · Обычная | Исправление бага или изолированная фича | Изучить → Реализовать → Протестировать → Провести ревью |
+| L1 · Обычная | Исправление бага или изолированная фича | Изучить → Реализовать → Прогнать тесты → Провести ревью |
 | L2 · Сложная | Рефакторинг или изменение в нескольких сервисах | Изучить → Составить и проверить план → Реализовать → Провести независимое ревью → Проверить |
 | L3 · Критичная | Изменение в проде, операция с риском для безопасности или необратимое действие | Изучить → Оценить риск → Получить одобрение → Сделать бэкап → Подготовить план → Выполнить → Проверить → Восстановить при необходимости |
 
-[SKILL.md](SKILL.md) описывает общий процесс и подсказывает агенту, какие справки загрузить для задачи. Восемь англоязычных справок охватывают [разработку](references/development.md), [проверку](references/verification.md), [работу в проде](references/production.md), [безопасность](references/security.md), [Git](references/git.md), [CI/CD](references/ci-cd.md), [локальное окружение](references/local-environment.md) и [документацию](references/documentation.md).
+После сбора требований и определения критериев приёмки разработка каждой фичи начинается с падающего теста. Подробнее о [цикле TDD](references/development.md#test-driven-development).
+
+[SKILL.md](SKILL.md) описывает общий процесс и подсказывает агенту, какие справки загрузить для задачи. Англоязычные справки охватывают [разработку](references/development.md), [работу с БД](references/database.md), [проверку](references/verification.md), [работу в проде](references/production.md), [безопасность](references/security.md), [Git](references/git.md), [CI/CD](references/ci-cd.md), [локальное окружение](references/local-environment.md) и [документацию](references/documentation.md).
